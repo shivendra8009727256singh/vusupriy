@@ -12,7 +12,7 @@ import {
 import arunTeamImage from '../../assets/images/home/team/arun-sharma.png'
 import priyankaTeamImage from '../../assets/images/home/team/priyanka.png'
 import priyaTeamImage from '../../assets/images/home/team/priya.png'
-import anujTeamImage from '../../assets/images/home/team/anuj-pratap-singh.png'
+import anujTeamImage from '../../assets/images/home/team/nitin-gupta.png'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 
@@ -79,7 +79,7 @@ const aboutTeamMembers = [
   },
   {
     id: 'anuj',
-    name: 'Anuj Pratap Singh',
+    name: 'Nitin Gupta',
     role: 'Project Management',
     image: anujTeamImage,
     description: 'Dream it, we\u0027ll design it! From big picture layouts to the tiniest details, our architectural magic brings your ideas to life with creativity and precision!',
