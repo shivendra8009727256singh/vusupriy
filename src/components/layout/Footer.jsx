@@ -253,6 +253,13 @@ function Footer() {
           </div>
         </div>
 
+        {/* VASUPRIY_POLICY_FOOTER_LINKS */}
+        <nav className="site-container" aria-label="Customer and legal policies" style={{display:'flex', flexWrap:'wrap', gap:'14px 26px', padding:'18px 0', alignItems:'center'}}>
+          <Link to="/policies/terms-and-conditions">Terms &amp; Conditions</Link>
+          <Link to="/policies/shipping-and-delivery">Shipping &amp; Delivery</Link>
+          <Link to="/policies/returns-and-refunds">Returns &amp; Refunds</Link>
+          <Link to="/policies/privacy-policy">Privacy Policy</Link>
+        </nav>
         <div className="footer-bottom">
           <div className="site-container footer-bottom-inner">
             <p>

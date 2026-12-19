@@ -21,6 +21,7 @@ import Gallery from './pages/Gallery/Gallery.jsx'
 import Blog from './pages/Blog/Blog.jsx'
 import BlogDetail from './pages/Blog/BlogDetail.jsx'
 import Contact from './pages/Contact/Contact.jsx'
+import PolicyPage from './pages/Policies/PolicyPage.jsx'
 
 function App() {
   return (
@@ -82,6 +83,7 @@ function App() {
           <Route path="blog" element={<Blog />} />
           <Route path="blog/:slug" element={<BlogDetail />} />
           <Route path="contact" element={<Contact />} />
+          <Route path="policies/:policySlug" element={<PolicyPage />} />
         </Route>
 
         <Route path="*" element={<Navigate to="/" replace />} />
